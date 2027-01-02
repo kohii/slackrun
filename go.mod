@@ -1,6 +1,6 @@
 module github.com/kohii/slackrun
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/joho/godotenv v1.5.1
@@ -9,6 +9,6 @@ require (
 )
 
 require (
-	github.com/go-test/deep v1.1.2 // indirect
+	github.com/go-test/deep v1.2.0 // indirect
 	github.com/gorilla/websocket v1.5.3 // indirect
 )
