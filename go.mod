@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/joho/godotenv v1.5.1
-	github.com/slack-go/slack v0.30.1
+	github.com/slack-go/slack v0.33.0
 	go.yaml.in/yaml/v3 v3.0.6
 )
 
